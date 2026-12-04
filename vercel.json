@@ -65,6 +65,11 @@
   ],
   "redirects": [
     {
+      "source": "/services/distressed-property",
+      "destination": "/services/international-sales-strategy",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
